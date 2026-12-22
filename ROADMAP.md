@@ -85,3 +85,28 @@ Done when:
 Out of scope: several documentation versions side by side, screenshots for
 the dark theme, links that open a page in a third-party AI service, a German
 devlog, content for Homeport v0.3.
+
+## M4 — Homeport v0.3
+
+The site shows what Homeport v0.3 does: the first business module,
+e-invoicing.
+
+Done when:
+
+1. The start page says what v0.3.0 does in the present tense, in English and
+   German. The *Deep modules* pillar names the e-invoicing module — XRechnung
+   and ZUGFeRD / Factur-X, validated and read in agreement with the KoSIT
+   validator. *Deep modules* and *Dock what you need* are no longer marked as
+   planned, and *Controlling & Finance* names validating incoming e-invoices.
+2. The Homeport documentation is rendered under `/docs/` from the tag
+   `v0.3.0`, including the module's rules and standards pages and every image
+   it embeds.
+3. Every problem type URI of a module,
+   `https://homeport.data-worx.de/modules/<id>/problems/<name>`, opened in a
+   browser leads to the page that explains it.
+4. The devlog has a post that introduces the e-invoicing module.
+5. The site is released with all of the above.
+
+Out of scope: a module catalogue or a page of its own per module, several
+documentation versions side by side, screenshots for the dark theme, a German
+devlog, content for Homeport v0.4.
