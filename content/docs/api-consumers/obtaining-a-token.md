@@ -1,6 +1,6 @@
 ---
 title: 'Obtaining a token'
-weight: 22
+weight: 25
 source: 'docs/api-consumers/obtaining-a-token.md'
 ---
 Every call to a module carries a bearer token. Homeport has no credentials

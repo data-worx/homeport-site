@@ -1,6 +1,6 @@
 ---
 title: 'Data model'
-weight: 30
+weight: 36
 source: 'docs/architecture/data-model.md'
 ---
 How Homeport keeps its data in PostgreSQL, why a table is either

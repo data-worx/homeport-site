@@ -1,6 +1,6 @@
 ---
 title: 'Reading usage'
-weight: 26
+weight: 29
 source: 'docs/api-consumers/reading-usage.md'
 ---
 Homeport counts what your tenant uses of every module, per hour and per

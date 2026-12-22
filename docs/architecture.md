@@ -95,10 +95,12 @@ imprint.local.txt       git-ignored: the imprint address, never committed
   heading in `docs/README.md`. That README, `releasing.md` and every
   `AGENTS.md` are not rendered. `content/docs/_index.md` records the tag.
 - **Problem type URIs lead to their page.** Homeport names its problem
-  types `https://homeport.data-worx.de/problems/<name>`. `sync-docs.sh`
-  gives every page under `reference/problems/` that path as an alias, and
-  their index `/problems/`. GitHub Pages cannot redirect, so Hugo writes a
-  page there that moves the browser on with a meta refresh;
+  types `https://homeport.data-worx.de/problems/<name>`, and a module its
+  own `https://homeport.data-worx.de/modules/<id>/problems/<name>`.
+  `sync-docs.sh` gives every page under `reference/problems/` and
+  `reference/modules/<id>/problems/` that path as an alias, and their index
+  the directory above, such as `/problems/`. GitHub Pages cannot redirect,
+  so Hugo writes a page there that moves the browser on with a meta refresh;
   `layouts/alias.html` keeps that page's links on the site. The gate `site`
   checks that every problem page has its URI.
 - **The documentation's links are resolved at build time.** Each synced

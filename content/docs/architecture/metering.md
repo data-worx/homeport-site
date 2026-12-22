@@ -1,6 +1,6 @@
 ---
 title: 'Metering'
-weight: 32
+weight: 38
 source: 'docs/architecture/metering.md'
 ---
 How a request through the gateway becomes usage in PostgreSQL, what is

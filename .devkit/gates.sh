@@ -43,18 +43,17 @@ gate_site() {
   return "${rc}"
 }
 
-# Every problem type page answers at its type URI /problems/<name>/, and
-# /problems/ at their index: the built site has a page there that leads to
-# the documentation.
+# Every problem type page answers at its type URI, /problems/<name>/ for the
+# platform's and /modules/<id>/problems/<name>/ for a module's, and an index
+# of them at the directory above: the built site has a page there that leads
+# to the documentation.
 check_problem_uris() {
-  local site="$1" docs="content/docs/reference/problems" page name rc=0
-  for page in "${docs}"/*.md; do
-    name="$(basename "${page}" .md)"
-    if [ "${name}" = "_index" ]; then
-      leads_to "${site}/problems/index.html" "/docs/reference/problems/" || rc=1
-    else
-      leads_to "${site}/problems/${name}/index.html" "/docs/reference/problems/${name}/" || rc=1
-    fi
+  local site="$1" docs="content/docs/reference" page uri rc=0
+  for page in "${docs}"/problems/*.md "${docs}"/modules/*/problems/*.md; do
+    uri="${page#"${docs}"}"
+    uri="${uri%.md}/"
+    uri="${uri%_index/}"
+    leads_to "${site}${uri}index.html" "/docs/reference${uri}" || rc=1
   done
   [ "${rc}" -eq 0 ] && echo "every problem type URI leads to its page"
   return "${rc}"
