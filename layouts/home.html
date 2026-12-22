@@ -128,8 +128,9 @@
       {{- range . }}
       <li class="card">
         {{ partial "icon.html" "hp-module" }}
-        {{ partial "badge.html" }}
-        <h3>{{ .title }}</h3>
+        {{- if .planned }}{{ partial "badge.html" }}{{ end }}
+        {{- /* The documentation a module links is English only. */}}
+        <h3>{{ if .url }}<a href="{{ .url }}"{{ if ne site.Language.Lang "en" }} hreflang="en"{{ end }}>{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
         <p>{{ .text }}</p>
       </li>
       {{- end }}

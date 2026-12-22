@@ -15,6 +15,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   it implements. The type URI of a module's problem, such as
   `/modules/e-invoicing/problems/unknown-syntax`, leads to the page that
   explains it when you open it in a browser.
+- The start page describes Homeport v0.3.0 with its first module,
+  e-invoicing: it reads XRechnung and ZUGFeRD / Factur-X and validates them
+  in agreement with the KoSIT validator, so finance can check incoming
+  e-invoices before they reach the ERP. The module is no longer marked as
+  planned and links its documentation, the status links the release v0.3.0,
+  and the poll now asks which module comes next.
+
+### Fixed
+
+- Long inline code in the documentation, such as a file path, wraps on a
+  narrow screen instead of running past the edge of the page.
+- Rule identifiers such as `BR-01` stay on one line in the tables of the
+  e-invoicing rules page instead of breaking at the hyphen.
 
 ## [0.4.1] - 2026-11-19
 
