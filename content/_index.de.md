@@ -4,7 +4,7 @@ description: "Fachdienste in deiner eigenen Infrastruktur: mandantenfähig, mit 
 eyebrow: "Open Source · AGPL-3.0 · selbst gehostet"
 lead: "Fachdienste in deiner eigenen Infrastruktur – mandantenfähig, mit Verbrauchsmessung, Open Source."
 subline: "Gateway, Mandanten, Authentifizierung, Rate Limits und Verbrauchsexport inklusive – dock die Fachmodule an, die du brauchst."
-status: "**Alpha · v0.2.0.** Lies das [Release](https://github.com/data-worx/homeport/releases/tag/v0.2.0) und starte es mit dem [Quickstart](https://github.com/data-worx/homeport#quickstart). Was als Nächstes kommt, steht in der [Roadmap](https://github.com/data-worx/homeport/blob/main/ROADMAP.md)."
+status: "**Alpha · v0.3.0.** Lies das [Release](https://github.com/data-worx/homeport/releases/tag/v0.3.0) und starte es mit dem [Quickstart](https://github.com/data-worx/homeport#quickstart). Was als Nächstes kommt, steht in der [Roadmap](https://github.com/data-worx/homeport/blob/main/ROADMAP.md)."
 
 features:
   id: features
@@ -18,12 +18,10 @@ features:
       text: "Die Nutzung wird pro Abteilung, Modul und Einheit gemessen und fürs Controlling exportiert."
     - icon: hp-module
       title: "Tiefe Module, echte Standards."
-      text: "Schwierige Fachstandards, richtig umgesetzt: vollständige Validierung, echte Sonderfälle. Keine Spielzeug-APIs."
-      planned: true
+      text: "Den Anfang macht die E-Rechnung: Das Modul liest XRechnung und ZUGFeRD / Factur-X und validiert sie in Übereinstimmung mit dem KoSIT-Validator. Keine Spielzeug-APIs."
     - icon: layers
       title: "Docke an, was du brauchst."
-      text: "Betreibe nur, was du brauchst. Deine internen APIs docken über den Modulvertrag an, ohne Neustart."
-      planned: "Katalogmodule docken auf dieselbe Weise an."
+      text: "Betreibe nur, was du brauchst. Katalogmodule und deine internen APIs docken über denselben Modulvertrag an, ohne Neustart."
   items:
     - icon: hp-quota
       title: "Faire Nutzung eingebaut."
@@ -61,6 +59,7 @@ team:
       title: "Wissen, wer was genutzt hat."
       points:
         - "Nutzung pro Abteilung, Modul und Einheit"
+        - "Eingehende E-Rechnungen validieren, bevor sie dein ERP erreichen"
         - text: "Nutzung als CSV oder JSON exportieren"
           planned: "Periode abschließen"
         - text: "Ein Webhook in dein ERP"
@@ -99,13 +98,16 @@ modules:
   title: "Module: unsere und deine"
   lead: "Module aus dem Homeport-Katalog, und die eigenen APIs deines Unternehmens direkt daneben angedockt. Derselbe Vertrag, dieselbe Plattform, dieselbe Leistungsverrechnung."
   examples:
+    - title: "E-Rechnung"
+      text: "XRechnung, ZUGFeRD / Factur-X"
+      url: "/docs/api-consumers/e-invoicing/"
     - title: "EDIFACT"
       text: "ORDERS, DESADV, INVOIC"
-    - title: "E-Rechnung"
-      text: "XRechnung, ZUGFeRD"
+      planned: true
     - title: "Bankformate"
       text: "CAMT, MT940, SEPA"
-  poll: "Welches Modul kommt zuerst? [Stimm in der Umfrage ab](https://github.com/data-worx/homeport/discussions/2) – die Entscheidung fällt jetzt."
+      planned: true
+  poll: "Welches Modul kommt als Nächstes? [Stimm in der Umfrage ab](https://github.com/data-worx/homeport/discussions/2)."
   link: "Zum Modulvertrag"
   url: "https://github.com/data-worx/homeport/tree/main/docs/reference/module-contract"
 

@@ -4,7 +4,7 @@ description: "Business services in your own infrastructure: multi-tenant, metere
 eyebrow: "Open source · AGPL-3.0 · self-hosted"
 lead: "Business services in your own infrastructure – multi-tenant, metered, open source."
 subline: "Gateway, tenants, authentication, rate limits and usage export included – add the business modules you need."
-status: "**Alpha · v0.2.0.** Read the [release](https://github.com/data-worx/homeport/releases/tag/v0.2.0) and run it with the [quickstart](https://github.com/data-worx/homeport#quickstart). What comes next is on the [roadmap](https://github.com/data-worx/homeport/blob/main/ROADMAP.md)."
+status: "**Alpha · v0.3.0.** Read the [release](https://github.com/data-worx/homeport/releases/tag/v0.3.0) and run it with the [quickstart](https://github.com/data-worx/homeport#quickstart). What comes next is on the [roadmap](https://github.com/data-worx/homeport/blob/main/ROADMAP.md)."
 
 features:
   id: features
@@ -18,12 +18,10 @@ features:
       text: "Usage is metered per department, per module and per unit, and exported for controlling."
     - icon: hp-module
       title: "Deep modules, real standards."
-      text: "Hard business standards, done properly: full validation, real edge cases. No toy APIs."
-      planned: true
+      text: "E-invoicing is the first: it reads XRechnung and ZUGFeRD / Factur-X, and validates them in agreement with the KoSIT validator. No toy APIs."
     - icon: layers
       title: "Dock what you need."
-      text: "Run only what you need. Your internal APIs dock on the module contract, without a restart."
-      planned: "Catalog modules dock the same way."
+      text: "Run only what you need. Catalog modules and your internal APIs dock on the same module contract, without a restart."
   items:
     - icon: hp-quota
       title: "Fair use by design."
@@ -61,6 +59,7 @@ team:
       title: "Know who used what."
       points:
         - "Usage per department, module and unit"
+        - "Validate incoming e-invoices before they reach your ERP"
         - text: "Export usage as CSV or JSON"
           planned: "Close a period"
         - text: "A webhook into your ERP"
@@ -99,13 +98,16 @@ modules:
   title: "Modules: ours and yours"
   lead: "Modules from the Homeport catalog, and your company's own APIs docked right next to them. Same contract, same platform, same chargeback."
   examples:
+    - title: "E-invoicing"
+      text: "XRechnung, ZUGFeRD / Factur-X"
+      url: "/docs/api-consumers/e-invoicing/"
     - title: "EDIFACT"
       text: "ORDERS, DESADV, INVOIC"
-    - title: "E-invoicing"
-      text: "XRechnung, ZUGFeRD"
+      planned: true
     - title: "Bank statement formats"
       text: "CAMT, MT940, SEPA"
-  poll: "Which module comes first? [Vote in the poll](https://github.com/data-worx/homeport/discussions/2) – it is being decided now."
+      planned: true
+  poll: "Which module comes next? [Vote in the poll](https://github.com/data-worx/homeport/discussions/2)."
   link: "Read the module contract"
   url: "https://github.com/data-worx/homeport/tree/main/docs/reference/module-contract"
 
