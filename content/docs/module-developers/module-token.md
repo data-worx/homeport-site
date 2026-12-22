@@ -1,6 +1,6 @@
 ---
 title: 'The module token'
-weight: 18
+weight: 19
 source: 'docs/module-developers/module-token.md'
 ---
 A module trusts one identity source: the short-lived token the gateway signs

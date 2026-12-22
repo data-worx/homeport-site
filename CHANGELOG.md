@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The documentation under `/docs/` now describes Homeport v0.3.0. It adds
+  the first module, e-invoicing: how to run it, how to validate and read an
+  invoice with it, and a reference of the rules it checks and the standards
+  it implements. The type URI of a module's problem, such as
+  `/modules/e-invoicing/problems/unknown-syntax`, leads to the page that
+  explains it when you open it in a browser.
+
 ## [0.4.1] - 2026-11-19
 
 ### Added

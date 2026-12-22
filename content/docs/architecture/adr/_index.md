@@ -1,6 +1,6 @@
 ---
 title: 'Architecture decision records'
-weight: 35
+weight: 41
 source: 'docs/architecture/adr/README.md'
 ---
 Decisions that are hard to reverse or cross a boundary. When an ADR is

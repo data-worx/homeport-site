@@ -1,6 +1,6 @@
 ---
 title: 'Errors'
-weight: 24
+weight: 27
 source: 'docs/api-consumers/errors.md'
 ---
 Every error Homeport answers with — whether the gateway or a module produced

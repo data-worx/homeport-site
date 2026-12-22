@@ -1,6 +1,6 @@
 ---
 title: 'Answering errors with the SDK'
-weight: 19
+weight: 20
 source: 'docs/module-developers/answering-errors.md'
 ---
 The [module contract](../reference/module-contract/README.md#errors) requires

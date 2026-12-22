@@ -47,6 +47,7 @@ expect pass "a sound site passes" ""
 expect fail "a link to a missing page fails" '<a href="/docs/b/">b</a>'
 expect fail "a relative link to a missing file fails" '<a href="docs/a/missing.html">m</a>'
 expect fail "a link to a missing anchor fails" '<a href="/docs/a/#nowhere">n</a>'
+expect fail "a missing image fails" '<img src="/docs/a/missing.png" alt="">'
 expect fail "an image from another host fails" '<img src="https://cdn.example.org/x.png" alt="">'
 expect fail "a protocol-relative script fails" '<script src="//cdn.example.org/x.js"></script>'
 expect fail "a stylesheet from another host fails" '<link rel="stylesheet" href="https://fonts.example.org/x.css">'

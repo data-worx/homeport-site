@@ -1,6 +1,6 @@
 ---
 title: 'Documenting endpoints'
-weight: 21
+weight: 22
 source: 'docs/module-developers/documenting-endpoints.md'
 ---
 A module serves an OpenAPI document of its endpoints at `/openapi/v1.json`.

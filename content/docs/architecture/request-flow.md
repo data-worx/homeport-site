@@ -1,6 +1,6 @@
 ---
 title: 'Request flow'
-weight: 31
+weight: 37
 source: 'docs/architecture/request-flow.md'
 ---
 How a request travels through Homeport, step by step: a call to a module,

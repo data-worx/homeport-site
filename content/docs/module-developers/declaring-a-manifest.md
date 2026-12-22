@@ -1,6 +1,6 @@
 ---
 title: 'Declaring a manifest with the SDK'
-weight: 16
+weight: 17
 source: 'docs/module-developers/declaring-a-manifest.md'
 ---
 Every module tells Homeport what it is at
@@ -119,7 +119,7 @@ open the dashboard, follow the endpoint of `echo` and append
   ],
   "scopes": ["echo.invoke"],
   "meters": ["requests"],
-  "contractVersion": 1,
+  "contractVersion": 2,
   "openApiUrl": "/openapi/v1.json"
 }
 ```
