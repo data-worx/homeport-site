@@ -88,6 +88,8 @@ devlog, content for Homeport v0.3.
 
 ## M4 — Homeport v0.3
 
+Done — released in v0.5.0.
+
 The site shows what Homeport v0.3 does: the first business module,
 e-invoicing.
 
