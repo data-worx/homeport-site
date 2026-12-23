@@ -21,6 +21,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   e-invoices before they reach the ERP. The module is no longer marked as
   planned and links its documentation, the status links the release v0.3.0,
   and the poll now asks which module comes next.
+- The architecture diagram on the start page names e-invoicing as the first
+  module from the catalog, where it used to say "Module A".
 
 ### Fixed
 
