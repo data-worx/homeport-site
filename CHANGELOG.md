@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- A second devlog post introduces e-invoicing, the first business module:
+  why it comes first, what it does with an invoice you received, how it is
+  held to the KoSIT validator, and what it deliberately leaves out.
+
 ### Changed
 
 - The documentation under `/docs/` now describes Homeport v0.3.0. It adds
