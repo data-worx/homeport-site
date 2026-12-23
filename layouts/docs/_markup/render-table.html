@@ -1,0 +1,29 @@
+{{- /* A table of the documentation, as Hugo renders it by default, but a cell
+that holds nothing but an identifier, such as BT-10 or EINV-SCHEMA, gets the
+class "identifier": the browser would break it at its hyphens. */ -}}
+{{- $identifier := `^[A-Z0-9]+(-[A-Z0-9]+)+$` -}}
+<table
+  {{- range $k, $v := .Attributes }}
+    {{- if $v }}
+      {{- printf " %s=%q" $k ($v | transform.HTMLEscape) | safeHTMLAttr }}
+    {{- end }}
+  {{- end }}>
+  <thead>
+    {{- range .THead }}
+    <tr>
+      {{- range . }}
+      <th{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</th>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </thead>
+  <tbody>
+    {{- range .TBody }}
+    <tr>
+      {{- range . }}
+      <td{{ if findRE $identifier (.Text | plainify | strings.TrimSpace) 1 }} class="identifier"{{ end }}{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</td>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </tbody>
+</table>

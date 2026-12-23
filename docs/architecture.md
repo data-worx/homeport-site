@@ -35,8 +35,8 @@ layouts/
   home.llms.txt         /llms.txt: every documentation page's Markdown
   page.html             text pages: imprint, privacy policy
   docs/                 the documentation: section and page layouts in
-                        HTML and Markdown, and render hooks for its links
-                        and images
+                        HTML and Markdown, and render hooks for its links,
+                        images and tables
   devlog/               the devlog: the list of posts and a post
   _partials/            head, header, footer, logo, icon, the
                         documentation's navigation, source link, Copy as
@@ -109,6 +109,11 @@ imprint.local.txt       git-ignored: the imprint address, never committed
   document gets its page, anything else in the repository its file on
   GitHub at the tag. A link into a reader directory that matches no page
   fails the build, so a rename upstream cannot leave a dead link here.
+- **Identifiers in the documentation's tables stay on one line.** A browser
+  breaks `BT-10` at its hyphen. The table hook gives a cell that holds
+  nothing but such an identifier, or a date, the class `identifier`, which
+  the stylesheet keeps from wrapping; cells with sentences still wrap. The
+  gate `site` checks that no such cell lacks the class.
 - **Every documentation page is also Markdown.** A reader working with an
   AI assistant needs the text, not the HTML around it. Hugo's `markdown`
   output format, set on `/docs/` by a cascade in `hugo.toml`, writes

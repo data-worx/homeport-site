@@ -38,6 +38,7 @@ gate_site() {
   [ "${rc}" -eq 0 ] && { bash scripts/check-site.sh "${out}" || rc=1; }
   [ "${rc}" -eq 0 ] && { check_problem_uris "${out}" || rc=1; }
   [ "${rc}" -eq 0 ] && { check_markdown "${out}" || rc=1; }
+  [ "${rc}" -eq 0 ] && { check_identifier_cells "${out}" || rc=1; }
   [ "${rc}" -eq 0 ] && { check_devlog "${out}" || rc=1; }
   rm -rf "${out}"
   return "${rc}"
@@ -88,6 +89,18 @@ check_markdown() {
   done < <(grep -oE "\]\(${base}[^)]*\)" "${site}/llms.txt" | sed 's/^](//; s/)$//')
   [ "${rc}" -eq 0 ] && echo "every documentation page has its Markdown, listed in llms.txt"
   return "${rc}"
+}
+
+# Every table cell of the documentation that holds nothing but an identifier,
+# such as BT-10, has the class that keeps it on one line.
+check_identifier_cells() {
+  local site="$1"
+  if grep -roE '<td( style=[^>]*)?>(<[^>]+>)*[A-Z0-9]+(-[A-Z0-9]+)+(<[^>]+>)*</td>' \
+      --include=index.html "${site}/docs"; then
+    echo "identifiers in table cells without the class identifier"
+    return 1
+  fi
+  echo "every identifier in a table cell stays on one line"
 }
 
 # The devlog has its RSS feed, and the feed lists every post by its URL.
@@ -150,7 +163,7 @@ leads_to() {
 gate_expectation() {
   case "$1" in
     build) echo "the site builds without warnings or errors" ;;
-    site)  echo "every internal link resolves, nothing loads from another host, every problem type URI leads to its page, every documentation page has its Markdown with absolute links, listed in llms.txt, the devlog feed lists every post, the start page lists the newest devlog posts" ;;
+    site)  echo "every internal link resolves, nothing loads from another host, every problem type URI leads to its page, every documentation page has its Markdown with absolute links, listed in llms.txt, every identifier in a table cell stays on one line, the devlog feed lists every post, the start page lists the newest devlog posts" ;;
   esac
 }
 
