@@ -26,8 +26,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Long inline code in the documentation, such as a file path, wraps on a
   narrow screen instead of running past the edge of the page.
-- Rule identifiers such as `BR-01` stay on one line in the tables of the
-  e-invoicing rules page instead of breaking at the hyphen.
+- Identifiers such as `BR-01`, `BT-10` or `EINV-RULE-SET-UNKNOWN` stay on
+  one line in the tables of the documentation instead of breaking at the
+  hyphen.
 
 ## [0.4.1] - 2026-11-19
 

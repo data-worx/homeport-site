@@ -390,9 +390,11 @@ code {
   line-height: 22px;
 }
 .doc th, .doc td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-/* Wide enough for the longest rule identifier, BR-TMP-CVD-01, which would
-   break at its hyphens. No nowrap: other tables have sentences here. */
+/* Keeps short first cells readable beside a column of sentences. */
 .doc td:first-child { min-width: 10em; }
+/* Set by the table render hook on a cell that is nothing but an identifier,
+   which would break at its hyphens. */
+.doc td.identifier { white-space: nowrap; }
 .doc th { border-bottom-color: var(--line-strong); }
 .doc blockquote { padding-left: var(--space-4); border-left: 3px solid var(--line-strong); color: var(--ink-muted); }
 .doc-reader h2 a { color: inherit; text-decoration: none; }
